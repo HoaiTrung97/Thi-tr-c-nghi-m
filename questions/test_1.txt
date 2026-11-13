@@ -1,0 +1,240 @@
+Câu 1. Hệ điều hành dùng để quản trị mạng phổ biến của Microsoft là:
+A. Windows 10
+B. Windows 11
+C*. Windows Server
+D. Ubuntu Desktop
+
+Câu 2. Dịch vụ quản lý domain trong Windows Server là:
+A. DNS
+B. DHCP
+C*. Active Directory
+D. IIS
+
+Câu 3. Domain Controller có chức năng:
+A. Cấp IP
+B*. Quản lý tài khoản và bảo mật domain
+C. Chia sẻ máy in
+D. Sao lưu dữ liệu
+
+Câu 4. Công cụ cấu hình IP tĩnh là:
+A. Device Manager
+B*. Network Connections
+C. Control Panel → Programs
+D. Task Manager
+
+Câu 5. Địa chỉ IP 192.168.1.1 thuộc lớp:
+A. A
+B. B
+C*. C
+D. D
+
+Câu 6. Lệnh kiểm tra IP là:
+A. ping
+B*. ipconfig
+C. tracert
+D. nslookup
+
+Câu 7. DNS dùng để:
+A. Cấp IP tự động
+B*. Phân giải tên miền
+C. Chia sẻ file
+D. Quản lý user
+
+Câu 8. DHCP cấp phát:
+A. User
+B. Password
+C*. IP Address
+D. Domain
+
+Câu 9. OU trong AD dùng để:
+A. Chia ổ đĩa
+B*. Tổ chức user và group
+C. Cài phần mềm
+D. Tạo IP
+
+Câu 10. GPO viết tắt của:
+A. Global Policy Option
+B*. Group Policy Object
+C. General Policy Object
+D. Group Program Option
+
+
+Câu 11. Khi nâng cấp thành DC cần cài:
+A. File Server
+B*. AD DS
+C. IIS
+D. FTP
+
+Câu 12. Domain có dạng:
+A. server01
+B. 192.168.1.1
+C*. company.local
+D. C:\domain
+
+Câu 13. User domain đăng nhập theo dạng:
+A. local\user
+B*. domain\user
+C. ip\user
+D. pc\user
+
+Câu 14. Forest trong AD là:
+A*. Tập hợp domain
+B. Tập hợp user
+C. Ổ đĩa
+D. Card mạng
+
+Câu 15. Schema trong AD lưu trữ:
+A. Dữ liệu file
+B*. Cấu trúc đối tượng
+C. IP
+D. Printer
+
+Câu 16. Replication dùng để:
+A. Cấp IP
+B*. Đồng bộ dữ liệu DC
+C. Cài Windows
+D. Reset mật khẩu
+
+Câu 17. Domain Functional Level quyết định:
+A*. Mức tính năng AD
+B. Màu giao diện
+C. IP
+D. Ổ cứng
+
+Câu 18. Công cụ quản lý AD là:
+A*. ADUC
+B. CMD
+C. Paint
+D. Word
+
+Câu 19. Group dùng để:
+A*. Gom user phân quyền
+B. Tạo IP
+C. Cài Windows
+D. Tạo RAM
+
+Câu 20. Default container chứa user là:
+A*. Users
+B. System32
+C. Program Files
+D. Temp
+
+Câu 21. DHCP Scope là:
+A*. Dải IP cấp phát
+B. Tên user
+C. Domain
+D. Password
+
+Câu 22. DNS Record A ánh xạ:
+A. IP → Mail
+B*. Name → IP
+C. IP → Name
+D. User → IP
+
+Câu 23. Reverse Lookup Zone dùng để:
+A*. IP sang Name
+B. Name sang IP
+C. Cấp IP
+D. Chia sẻ file
+
+Câu 24. IIS dùng để:
+A*. Web Server
+B. Cấp IP
+C. Quản lý User
+D. Backup
+
+Câu 25. NTFS Permission áp dụng cho:
+A*. File & Folder
+B. IP
+C. Domain
+D. Card mạng
+
+Câu 26. Share Permission hoạt động khi:
+A*. Truy cập qua mạng
+B. Truy cập local
+C. Đăng nhập
+D. Cài Windows
+
+Câu 27. Full Control bao gồm:
+A. Chỉ đọc
+B. Đọc & ghi
+C*. Toàn quyền
+D. Chỉ xóa
+
+Câu 28. DNS Port mặc định:
+A. 80
+B. 21
+C*. 53
+D. 25
+
+Câu 29. DHCP Port mặc định:
+A*. 67/68
+B. 80
+C. 443
+D. 21
+
+Câu 30. File Server dùng để:
+A*. Chia sẻ dữ liệu
+B. Cấp IP
+C. Phân giải tên
+D. Tạo domain
+
+Câu 31. GPO áp dụng theo thứ tự:
+A. OU → Domain → Site
+B*. Site → Domain → OU
+C. Domain → OU → Site
+D. OU → Site → Domain
+
+Câu 32. Password Policy cấu hình ở:
+A*. Domain
+B. Client
+C. Printer
+D. DHCP
+
+Câu 33. RAID 1 là:
+A. Striping
+B*. Mirroring
+C. Parity
+D. Backup
+
+Câu 34. Backup System State dùng để:
+A*. Lưu AD
+B. Lưu IP
+C. Lưu RAM
+D. Lưu Monitor
+
+Câu 35. Join Domain thực hiện ở:
+A*. System Properties
+B. Paint
+C. CMD
+D. Calculator
+
+Câu 36. Ping dùng để:
+A*. Kiểm tra kết nối
+B. Tạo IP
+C. Tạo User
+D. Reset Server
+
+Câu 37. Firewall dùng để:
+A*. Bảo mật mạng
+B. Cấp IP
+C. Tạo OU
+D. Cài AD
+
+Câu 38. Event Viewer dùng để:
+A*. Xem log hệ thống
+B. Tạo domain
+C. Cấp IP
+D. Chia sẻ file
+
+Câu 39. Server Core là:
+A*. Không có GUI
+B. Có GUI
+C. Là client
+D. Là DNS
+
+Câu 40. RDP dùng port:
+A*. 3389
+B. 80
+C. 21
+D. 53
