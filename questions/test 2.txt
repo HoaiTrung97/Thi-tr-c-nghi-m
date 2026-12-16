@@ -1,0 +1,119 @@
+Câu 1: Dịch vụ nào dùng để phân giải tên miền thành địa chỉ IP?
+A. DHCP
+B*. DNS
+C. FTP
+D. IIS
+
+Câu 2: Trong Windows Server, Active Directory dùng để:
+A. Chia sẻ máy in
+B*. Quản lý tập trung tài khoản và tài nguyên mạng
+C. Cấu hình card mạng
+D. Sao lưu dữ liệu
+
+Câu 3: Lệnh dùng để kiểm tra kết nối mạng là:
+A. ipconfig
+B. netstat
+C*. ping
+D. tracert
+
+Câu 4: DHCP có chức năng:
+A*. Cấp phát địa chỉ IP tự động
+B. Phân giải tên miền
+C. Quản lý người dùng
+D. Chia sẻ file
+
+Câu 5: Giao thức dùng để truyền file là:
+A. SMTP
+B*. FTP
+C. HTTP
+D. DNS
+
+Câu 6: Cổng mặc định của giao thức HTTP là:
+A. 20
+B. 21
+C*. 80
+D. 443
+
+Câu 7: Thiết bị dùng để kết nối các mạng khác nhau là:
+A. Switch
+B. Hub
+C*. Router
+D. Access Point
+
+Câu 8: NTFS là:
+A. Giao thức mạng
+B*. Hệ thống tập tin
+C. Dịch vụ mạng
+D. Phần mềm bảo mật
+
+Câu 9: Lệnh dùng để xem cấu hình IP trên Windows:
+A*. ipconfig
+B. nslookup
+C. net user
+D. gpupdate
+
+Câu 10: Group Policy dùng để:
+A. Cài đặt driver
+B*. Quản lý chính sách hệ thống
+C. Tạo phân vùng ổ đĩa
+D. Chia sẻ thư mục
+
+Câu 11: Domain Controller là máy chủ:
+A. Lưu trữ website
+B*. Điều khiển miền và xác thực người dùng
+C. Chia sẻ dữ liệu
+D. Cấp phát IP
+
+Câu 12: Dịch vụ web trên Windows Server là:
+A*. IIS
+B. DNS
+C. DHCP
+D. AD DS
+
+Câu 13: Lệnh nào dùng để gia nhập máy tính vào Domain?
+A. dcpromo
+B. systeminfo
+C*. sysdm.cpl
+D. net share
+
+Câu 14: Mô hình mạng Client/Server có đặc điểm:
+A. Không cần máy chủ
+B*. Quản lý tập trung
+C. Tất cả máy ngang hàng
+D. Không bảo mật
+
+Câu 15: Địa chỉ IP nào thuộc lớp C?
+A. 10.0.0.1
+B. 172.16.0.1
+C*. 192.168.1.1
+D. 224.0.0.1
+
+Câu 16: Subnet Mask mặc định của lớp C là:
+A. 255.0.0.0
+B. 255.255.0.0
+C*. 255.255.255.0
+D. 255.255.255.255
+
+Câu 17: Dịch vụ DNS thường sử dụng cổng:
+A. 21
+B. 25
+C*. 53
+D. 110
+
+Câu 18: Lệnh dùng để cập nhật Group Policy:
+A*. gpupdate /force
+B. ipconfig /renew
+C. ping localhost
+D. shutdown -r
+
+Câu 19: RAID 1 là kỹ thuật:
+A. Gộp ổ đĩa
+B. Chia dữ liệu
+C*. Nhân bản dữ liệu
+D. Nén dữ liệu
+
+Câu 20: Remote Desktop dùng để:
+A. Chia sẻ file
+B*. Điều khiển máy tính từ xa
+C. Cấp phát IP
+D. Phân giải tên miền
