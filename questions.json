@@ -1,5 +1,21 @@
 [
   {
+    "name": "XDPTCT_C1",
+    "file": "questions/xdptct_c1.txt"
+  },
+  {
+    "name": "XDPTCT_C2",
+    "file": "questions/xdptct_c2.txt"
+  },
+  {
+    "name": "XDPTCT_C3",
+    "file": "questions/xdptct_c3.txt"
+  },
+  {
+    "name": "XDPTCT_C4",
+    "file": "questions/xdptct_c4.txt"
+  },
+  {
     "name": "Quản trị mạng Windows",
     "file": "questions/test_1.txt"
   },
