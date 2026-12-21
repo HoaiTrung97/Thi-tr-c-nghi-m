@@ -1,0 +1,299 @@
+Câu 1. Theo tập bài giảng, các cơ sở lý luận nền tảng (Foundations) của việc xây dựng chương trình giáo dục có vai trò gì?
+A. Xác định mức học phí cho từng khóa học
+B*. Tạo ra ranh giới ngoài của kiến thức (external boundaries of knowledge) về chương trình giáo dục
+C. Quy định số lượng sinh viên tối đa của mỗi lớp
+D. Thay thế hoàn toàn bản đề cương chi tiết môn học
+
+Câu 2. Cơ sở nào được coi là kiến thức trọng tâm cho việc thiết kế xây dựng chương trình giáo dục, ảnh hưởng trực tiếp đến mục đích, mục tiêu và cách thức tổ chức chương trình?
+A. Cơ sở kinh tế học
+B. Cơ sở công nghệ thông tin
+C*. Cơ sở triết học
+D. Cơ sở sinh học phát triển
+
+Câu 3. Tác giả nào đã khẳng định: "Cơ sở triết học đã đi sâu vào từng quyết định quan trọng trong việc xây dựng chương trình giáo dục và giảng dạy trong nhà trường"?
+A. John Dewey
+B*. Thomas Hopkins
+C. Ralph Tyler
+D. Carter V. Good
+
+Câu 4. Theo John Goodlad, cơ sở triết học giữ vị trí nào trong việc đưa ra quyết định về chương trình?
+A. Điểm kết thúc
+B*. "Khởi điểm" (beginning point)
+C. Thành tố phụ trợ
+D. Phương tiện đánh giá cuối khóa
+
+Câu 5. Nhà giáo dục nổi tiếng John Dewey quan niệm hoạt động giáo dục trong nhà trường được ví như điều gì?
+A. Một cỗ máy sản xuất
+B. Một cuộc đua tài chính
+C*. Phòng thí nghiệm ở đó các triết lý giáo dục được kiểm nghiệm và hiện thực hóa
+D. Một trung tâm dịch vụ khách hàng
+
+Câu 6. Theo Ralph Tyler, cơ sở triết học và cơ sở tâm lý học tập đóng vai trò gì trong việc xác định các mục tiêu giảng dạy cụ thể?
+A. Thước đo tài chính
+B*. "Màn lọc" (philosophy filter)
+C. Tiêu chuẩn tuyển sinh
+D. Đề cương chi tiết
+
+Câu 7. Khác với quan điểm của John Dewey, Ralph Tyler xếp cơ sở triết học ở vị trí nào trong mô hình xác định mục đích giáo dục?
+A. Là điểm khởi đầu duy nhất
+B*. Ngang hàng trong mối tương tác với 4 yếu tố khác (người học, xã hội, chuyên gia môn học, tâm lý học)
+C. Là yếu tố sau cùng khi chương trình đã hoàn thành
+D. Không có vai trò trong xác định mục tiêu
+
+Câu 8. Triết lý về cuộc sống và giáo dục thường được xác định dựa trên ba yếu tố cơ bản nào?
+A. Tính chi phí, tính lợi nhuận, tính cạnh tranh
+B*. Cái gì tốt (tính giá trị), Cái gì đúng (tính chân lý), Cái gì thực (bản chất)
+C. Tính ngắn hạn, tính trung hạn, tính dài hạn
+D. Tính lý thuyết, tính bài tập, tính kiểm tra
+
+Câu 9. Trong môi trường giáo dục, câu hỏi triết học "Cái gì tốt?" hướng sự quan tâm đến khía cạnh nào?
+A. Bản chất của tri thức
+B*. Tính giá trị của nội dung và mục đích giáo dục
+C. Phương pháp tìm ra chân lý
+D. Số lượng bài thi học kỳ
+
+Câu 10. Trong môi trường giáo dục, câu hỏi triết học "Cái gì đúng?" đề cập đến khía cạnh nào?
+A. Giá trị đạo đức thẩm mỹ
+B*. Tính chân lý và phương pháp tìm ra chân lý trong dạy học
+C. Mức lương của giáo viên
+D. Cơ sở vật chất trường học
+
+Câu 11. Trong môi trường giáo dục, câu hỏi triết học "Cái gì thực?" tập trung giải quyết vấn đề nào?
+A*. Bản chất của việc dạy học và nội dung giáo dục
+B. Quy trình nộp học phí
+C. Lịch thi tốt nghiệp
+D. Bảng phân công cán bộ quản lý
+
+Câu 12. Thuyết triết học giáo dục nào đề cập đến tính thực nghiệm, dựa vào sự thay đổi, quá trình và coi học tập là quá trình giải quyết vấn đề trong các tình huống thực?
+A. Thuyết duy tâm (Idealism)
+B. Thuyết duy thực (Realism)
+C*. Thuyết thực dụng (Pragmatism)
+D. Thuyết hiện sinh (Existentialism)
+
+Câu 13. Trong thuyết thực dụng, cơ sở của mối tương tác giữa người học và môi trường học chính là quan điểm nào?
+A. Quan điểm về tính vĩnh cửu
+B*. Quan điểm về sự thay đổi (notion of change)
+C. Quan điểm về tính cố định của tri thức
+D. Quan điểm về sự áp đặt từ giáo viên
+
+Câu 14. Triết lý giáo dục truyền thống nào tập trung nhấn mạnh vào các ý tưởng vĩnh cửu, môn học và nội dung tri thức có tính lý thuyết cao?
+A*. Thuyết duy tâm
+B. Thuyết thực dụng
+C. Thuyết hiện sinh
+D. Thuyết tái thiết xã hội
+
+Câu 15. Triết lý giáo dục nào chú trọng đến thế giới vật chất khách quan và cho rằng học tập là quá trình quan sát, nghiệm chứng thực tế tự nhiên?
+A. Thuyết duy tâm
+B*. Thuyết duy thực
+C. Thuyết hiện sinh
+D. Thuyết kết cấu
+
+Câu 16. Triết lý giáo dục nào đề cao sự tự do lựa chọn, tính cá nhân và trách nhiệm cá nhân của người học đối với sự phát triển của bản thân?
+A. Thuyết duy thực
+B. Thuyết duy tâm
+C*. Thuyết hiện sinh
+D. Thuyết thực dụng
+
+Câu 17. Khi phân tích cơ sở xã hội để xây dựng chương trình học, người làm chương trình cần xem xét hai cấp độ nhu cầu nào?
+A. Nhu cầu của giáo viên và nhu cầu của hiệu trưởng
+B*. Nhu cầu của cá nhân người học và nhu cầu của xã hội
+C. Nhu cầu của ngân hàng và nhu cầu của nhà tài trợ
+D. Nhu cầu trong nước và nhu cầu xuất khẩu
+
+Câu 18. Việc phân tích cơ sở xã hội đòi hỏi chương trình giáo dục phải đáp ứng trực tiếp yêu cầu của đối tượng nào?
+A. Các nhà xuất bản sách
+B*. Thị trường lao động và nhà sử dụng lao động
+C. Các cơ quan truyền thông
+D. Các câu lạc bộ giải trí
+
+Câu 19. Để đảm bảo cơ sở xã hội khi thiết kế chương trình học, lực lượng nào sau đây NÊN tham gia vào quá trình xây dựng chương trình?
+A. Chỉ duy nhất các nhà toán học
+B*. Các nhà khoa học sư phạm, xã hội học, tâm lý học, nhà sử dụng lao động và cựu sinh viên
+C. Chỉ đại diện các đại lý bán sách giáo khoa
+D. Học sinh tiểu học và phụ huynh học sinh mẫu giáo
+
+Câu 20. Yếu tố nào làm cho nhu cầu xã hội và nhu cầu cá nhân người học luôn biến đổi mạnh mẽ trong thời đại ngày nay?
+A. Sự tăng giá của vật liệu xây dựng
+B*. Nền kinh tế, thị trường nhân lực và sự hội nhập quốc tế
+C. Sự thay đổi thời tiết theo mùa
+D. Các quy định về giao thông đường bộ
+
+Câu 21. Trường phái tâm lý học nào xác định vai trò to lớn của "hoạt động" trong việc hình thành, phát triển tâm lý, ý thức, trí tuệ và kỹ năng của cá nhân?
+A. Tâm lý học hành vi cổ điển
+B*. Tâm lý học hoạt động
+C. Tâm lý học phân tâm
+D. Tâm lý học nhân văn
+
+Câu 22. Theo tâm lý học hoạt động, "hoạt động" có vai trò như thế nào đối với tâm lý con người?
+A. Chỉ là nơi thư giãn sau giờ học
+B*. Là nguồn gốc, phương thức, phương tiện và điều kiện thể hiện, phát triển tâm lý người
+C. Là yếu tố ngẫu nhiên không liên quan đến nhận thức
+D. Là rào cản hạn chế sự tư duy
+
+Câu 23. Quan điểm của tâm lý học hoạt động đòi hỏi việc xây dựng và thực thi chương trình giáo dục phải tránh điều gì?
+A. Tránh các hoạt động thực hành
+B*. Tránh lý thuyết, lý luận thuần túy, nhồi nhét thụ động
+C. Tránh việc cho sinh viên tự học
+D. Tránh kiểm tra đánh giá
+
+Câu 24. Theo quan điểm của tâm lý học hiện đại, việc tiếp thu tri thức mới của người học phải dựa trên cơ sở nào?
+A. Một bộ óc hoàn toàn trống rỗng
+B*. Nền tảng những cái đã có sẵn trong đầu của người học
+C. Việc học thuộc lòng từng từ trong sách
+D. Sự bắt buộc tuyệt đối từ giảng viên
+
+Câu 25. Tâm lý học hiện đại khẳng định việc chuyển biến tri thức thành kỹ năng, kỹ xảo của người học được thực hiện thông qua con đường nào?
+A. Nghe giảng thụ động
+B*. Hoạt động và thực hành của người học
+C. Đọc thuộc lòng các công thức
+D. Quan sát người khác làm mà không thực hiện
+
+Câu 26. Theo tâm lý học suy luận, các kỹ năng cơ bản của người học phải được rèn luyện qua các tình huống như thế nào?
+A. Tình huống giả định phi thực tế
+B*. Các tình huống thực tế chứ không tập trung rời rạc từng kỹ năng
+C. Các bài tập lý thuyết suông
+D. Các câu hỏi mẹo không liên quan bài học
+
+Câu 27. Để tránh sự quá tải và căng thẳng cho sinh viên, cơ sở tâm lý học yêu cầu việc sắp xếp nội dung chương trình phải đảm bảo điều gì?
+A. Tăng tối đa số lượng môn lý thuyết
+B*. Đảm bảo lượng kiến thức vừa phải, phân phối thời gian hợp lý và chú trọng tính thực hành
+C. Cắt bỏ hoàn toàn các giờ thảo luận
+D. Kéo dài thời gian mỗi buổi học lên 8 tiếng
+
+Câu 28. Cơ sở tâm lý học yêu cầu việc sắp xếp các môn học trong chương trình đào tạo phải tuân thủ các tính chất nào?
+A. Rời rạc, độc lập và ngẫu nhiên
+B*. Tính hệ thống, tính kế thừa, hỗ trợ và bổ sung cho nhau
+C. Trùng lặp hoàn toàn về nội dung
+D. Xáo trộn không theo trình tự logic
+
+Câu 29. Bản chất của quá trình dạy học theo lý luận dạy học hiện đại là quá trình gì?
+A. Giảng viên đọc cho sinh viên chép
+B*. Thiết kế, tổ chức, điều khiển nhằm tích cực hóa hoạt động nhận thức của người học
+C. Cho sinh viên tự nghiên cứu không cần hướng dẫn
+D. Kiểm tra sĩ số sinh viên hàng ngày
+
+Câu 30. Trong mối quan hệ biện chứng giữa dạy và học, lý luận dạy học hiện đại xác định yếu tố nào giữ vị trí trung tâm?
+A. Hoạt động giảng dạy của giáo viên
+B*. Nội dung hoạt động học của người học
+C. Quản lý của phòng đào tạo
+D. Hệ thống cơ sở vật chất
+
+Câu 31. Căn cứ đầu tiên để lựa chọn và sắp xếp nội dung kiến thức vào chương trình môn học và chương trình đào tạo là gì?
+A. Giá tiền của sách giáo trình
+B*. Hệ mục tiêu học tập về kiến thức, kỹ năng, thái độ, năng lực cần trang bị cho người học
+C. Sở thích riêng của người biên soạn
+D. Số lượng câu hỏi trắc nghiệm có sẵn
+
+Câu 32. Yêu cầu nào sau đây KHÔNG thuộc ba yêu cầu tóm tắt từ cơ sở lý luận dạy học hiện đại khi xây dựng chương trình?
+A. Đảm bảo chuẩn kiến thức bậc học, ngành học và môn học
+B. Đảm bảo tính cập nhật, hiện đại về nội dung
+C. Đảm bảo các nguyên tắc, quy luật của quá trình dạy học
+D*. Đảm bảo giảm tối đa thời lượng thực hành
+
+Câu 33. Từ "màn lọc triết lý giáo dục", người xây dựng chương trình sẽ thực hiện công việc gì đối với danh mục các mục tiêu tổng quát?
+A. Nhân đôi số lượng mục tiêu
+B*. Loại bỏ những mục tiêu không phù hợp, không khả thi với triết lý nhà trường
+C. Giữ nguyên tất cả các mục tiêu trùng lặp
+D. Chuyển toàn bộ mục tiêu thành bài tập về nhà
+
+Câu 34. Màn lọc thứ hai được Ralph Tyler đưa ra sau màn lọc triết lý giáo dục để sàng lọc mục tiêu là gì?
+A. Màn lọc kinh tế
+B*. Màn lọc tâm lý học tập
+C. Màn lọc công nghệ
+D. Màn lọc xã hội học
+
+Câu 35. Màn lọc tâm lý học tập giúp người xây dựng chương trình xác định được các mục tiêu giáo dục như thế nào?
+A. Mục tiêu chung chung viễn vông
+B*. Những mục tiêu quan trọng và khả thi nhất phù hợp với tâm lý lứa tuổi người học
+C. Những mục tiêu chỉ dành cho học sinh giỏi
+D. Các mục tiêu không cần đánh giá
+
+Câu 36. Việc phân tích các cơ sở lý luận nền tảng (triết học, xã hội, tâm lý, dạy học) nhằm mục đích chung là gì đối với nhà quản lý và giảng viên?
+A. Để nâng cao mức phí đào tạo
+B*. Giúp ra quyết định khoa học trong thiết kế, thực thi và đánh giá chương trình giáo dục
+C. Giảm bớt số lượng giáo viên giảng dạy
+D. Bỏ qua các khâu đánh giá chất lượng
+
+Câu 37. Theo Thomas Hopkins, tất cả các thành tố của chương trình giáo dục hầu như đều dựa trên cơ sở nào?
+A. Cơ sở công nghệ
+B*. Cơ sở triết học
+C. Cơ sở địa lý
+D. Cơ sở tài chính
+
+Câu 38. Khái niệm "Notion of change" (Quan điểm về sự thay đổi) là nét đặc trưng cốt lõi của trường phái triết học nào?
+A. Thuyết duy tâm
+B. Thuyết duy thực
+C*. Thuyết thực dụng
+D. Thuyết kinh viện
+
+Câu 39. Vai trò của người dạy theo cách tiếp cận của tâm lý học hiện đại và thuyết thực dụng được chuyển đổi thành gì?
+A. Người truyền thụ tri thức độc đoán
+B*. Người tư vấn, hướng dẫn và hỗ trợ người học giải quyết vấn đề
+C. Người kiểm tra sĩ số đơn thuần
+D. Người đọc chép trên lớp
+
+Câu 40. Phân tích nhu cầu của thị trường lao động và nhà sử dụng lao động thuộc về việc nghiên cứu cơ sở nào?
+A. Cơ sở triết học
+B*. Cơ sở xã hội
+C. Cơ sở tâm lý học
+D. Cơ sở sinh học
+
+Câu 41. Cơ sở tâm lý học đòi hỏi chương trình dạy học phải tạo được yếu tố nào cho người học trong suốt khóa học?
+A. Sự sợ hãi thi cử
+B*. Động cơ học tập đúng đắn và tính tích cực chủ động
+C. Thói quen thụ động chờ đợi
+D. Sự phụ thuộc hoàn toàn vào bài giảng
+
+Câu 42. Việc sắp xếp nội dung các môn học có tính kế thừa và bổ sung cho nhau nhằm đáp ứng quy luật nào của tâm lý học?
+A. Quy luật quên tự nhiên
+B*. Quy luật nhận thức và hình thành kỹ năng, kỹ xảo của người học
+C. Quy luật ức chế thần kinh
+D. Quy luật mệt mỏi thể chất
+
+Câu 43. Sự tác động qua lại giữa cá nhân người học và môi trường học tập tạo ra điều gì theo tâm lý học hiện đại?
+A. Sự căng thẳng thần kinh
+B*. Sự nhận thức và kinh nghiệm học tập tích lũy của người học
+C. Sự lãng phí thời gian
+D. Sự trùng lặp kiến thức
+
+Câu 44. Quá trình dạy học thực chất là quá trình điều khiển hoạt động nào của người học?
+A. Hoạt động vui chơi giải trí
+B*. Hoạt động nhận thức
+C. Hoạt động lao động chân tay
+D. Hoạt động giao tiếp tự do
+
+Câu 45. Khi xây dựng chương trình môn học, việc đảm bảo "chuẩn kiến thức môn học" nhằm mục đích gì?
+A. Tăng độ khó đánh đố sinh viên
+B*. Đạt được mục tiêu đào tạo và chuẩn đầu ra của ngành học
+C. Giảm số lượng tín chỉ của môn học
+D. Giới hạn sự sáng tạo của giảng viên
+
+Câu 46. Việc lấy ý kiến đóng góp của cựu sinh viên khi chỉnh sửa chương trình thể hiện việc vận dụng cơ sở nào?
+A. Cơ sở lịch sử
+B*. Cơ sở xã hội
+C. Cơ sở triết học duy tâm
+D. Cơ sở tâm lý học hành vi
+
+Câu 47. Yếu tố nào giúp nhà thiết kế chương trình xác định được "giá trị của nội dung chương trình và nguồn học liệu cần sử dụng"?
+A. Cơ sở kế toán
+B*. Cơ sở triết học
+C. Cơ sở hành chính
+D. Cơ sở pháp lý thuần túy
+
+Câu 48. Theo bài giảng, nếu chương trình chỉ chú trọng đến tri thức lý thuyết mà thiếu thực hành thì vi phạm cơ sở nào?
+A. Chỉ vi phạm cơ sở tài chính
+B*. Vi phạm cơ sở tâm lý học và lý luận dạy học hiện đại
+C. Vi phạm cơ sở địa lý
+D. Không vi phạm cơ sở nào
+
+Câu 49. Mục đích cuối cùng của việc kết hợp hài hòa các cơ sở khoa học trong xây dựng chương trình là gì?
+A. In ra bộ sách giáo khoa đẹp mắt
+B*. Tạo ra một chương trình giáo dục chất lượng, khả thi và đáp ứng nhu cầu xã hội
+C. Đạt thành tích về số lượng môn học
+D. Rút ngắn thời gian đào tạo xuống còn vài ngày
+
+Câu 50. Bốn cơ sở khoa học chính được phân tích sâu trong Chương 2 của tập bài giảng bao gồm:
+A. Cơ sở toán học, cơ sở lý học, cơ sở hóa học, cơ sở sinh học
+B*. Cơ sở triết học, cơ sở xã hội, cơ sở tâm lý học, cơ sở lý luận dạy học hiện đại
+C. Cơ sở kinh tế, cơ sở tài chính, cơ sở nhân sự, cơ sở thị trường
+D. Cơ sở pháp luật, cơ sở hành chính, cơ sở văn thư, cơ sở lưu trữ
