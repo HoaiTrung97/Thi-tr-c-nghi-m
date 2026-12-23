@@ -1,0 +1,299 @@
+Câu 1. Tiếp cận xây dựng chương trình giáo dục là gì?
+A. Là hệ thống quy định pháp lý do Bộ Giáo dục và Đào tạo ban hành, làm căn cứ bắt buộc để tổ chức và triển khai chương trình giáo dục.
+B*. Sự thể hiện quan điểm của người thiết kế nhìn nhận về hiện tượng, thực tế, giá trị chương trình và khối lượng kiến thức
+C. Là danh mục các loại sách giáo khoa, tài liệu học tập và giáo trình cần được lựa chọn, trang bị cho thư viện phục vụ hoạt động đào tạo.
+D. Là hệ thống các bước tổ chức kiểm tra, đánh giá kết quả học tập, xét điều kiện tốt nghiệp và thực hiện việc cấp bằng cho người học.
+
+Câu 2. Theo bài giảng, có mấy cách tiếp cận phổ biến trong phát triển chương trình giáo dục?
+A. 2 cách tiếp cận
+B. 3 cách tiếp cận
+C*. 4 cách tiếp cận
+D. 5 cách tiếp cận
+
+Câu 3. Những người xây dựng chương trình theo cách tiếp cận nội dung (The content approach) quan niệm giáo dục là quá trình gì?
+A. Quá trình giải quyết các vấn đề thực tiễn
+B*. Quá trình truyền thụ kiến thức của người dạy cho người học
+C. Quá trình tự rèn luyện kỹ năng mềm của sinh viên
+D. Quá trình hợp tác giữa nhà trường và doanh nghiệp
+
+Câu 4. Nhược điểm lớn nhất của cách tiếp cận nội dung là gì?
+A. Đòi hỏi nguồn kinh phí đầu tư tương đối lớn để xây dựng hệ thống tài liệu, trang thiết bị và điều kiện phục vụ hoạt động giảng dạy.
+B*. Đẩy người học vào thế thụ động tiếp nhận kiến thức, không đề cập đến chiến lược dạy học và đánh giá
+C. Gặp nhiều hạn chế trong việc áp dụng hình thức kiểm tra trắc nghiệm để đánh giá mức độ tiếp thu kiến thức của người học.
+D. Hạn chế quyền chủ động của giảng viên trong việc lựa chọn, điều chỉnh và biên soạn tài liệu phù hợp với nội dung giảng dạy.
+
+Câu 5. Trong cách tiếp cận theo mục tiêu (The objective approach), điểm xuất phát của việc xây dựng chương trình là gì?
+A. Tiến hành lựa chọn và sắp xếp danh mục sách giáo khoa, giáo trình cùng các tài liệu tham khảo phù hợp với nội dung đào tạo.
+B*. Xác định rõ ràng, tường minh mục đích và mục tiêu của chương trình/khóa đào tạo
+C. Xây dựng kế hoạch phân công giảng viên phụ trách các học phần, đảm bảo phù hợp với chuyên môn và yêu cầu giảng dạy.
+D. Lập kế hoạch xây dựng, trang bị phòng học, phòng thí nghiệm và các cơ sở vật chất cần thiết phục vụ quá trình đào tạo.
+
+Câu 6. Trong cách tiếp cận theo mục tiêu, nội dung kiến thức được lựa chọn dựa trên cơ sở nào?
+A. Dựa trên kinh nghiệm chuyên môn, sở thích và định hướng giảng dạy của giảng viên phụ trách từng học phần trong chương trình.
+B*. Nhằm giúp người học đạt tới những mục tiêu đào tạo đã được xác định từ trước
+C. Căn cứ vào số lượng chương, độ dài nội dung và cách phân chia kiến thức trong giáo trình được sử dụng để giảng dạy.
+D. Dựa trên mức độ dễ hoặc khó của các câu hỏi kiểm tra, nhằm thuận tiện cho việc tổ chức thi và đánh giá kết quả học tập.
+
+Câu 7. Cách tiếp cận quá trình/phát triển (The process/development approach) nhìn nhận việc xây dựng chương trình như thế nào?
+A. Xem chương trình đào tạo là một sản phẩm được thiết kế hoàn chỉnh ngay từ đầu và giữ nguyên trong suốt quá trình triển khai.
+B*. Là một quá trình liên tục, mở, mềm dẻo và chú trọng đến kinh nghiệm học tập của người học
+C. Xem việc xây dựng chương trình là nhiệm vụ chủ yếu thuộc trách nhiệm của cơ quan quản lý, không cần sự tham gia của các bên liên quan.
+D. Xem chương trình đào tạo là một văn bản pháp quy được biên soạn một lần, ban hành và áp dụng ổn định trong thời gian dài.
+
+Câu 8. Thuật ngữ CDIO trong cách tiếp cận CDIO là viết tắt của các từ tiếng Anh nào?
+A. Create - Design - Inspect - Organize
+B*. Conceive - Design - Implement - Operate
+C. Control - Develop - Integrate - Optimize
+D. Concept - Detail - Input - Output
+
+Câu 9. Trong tiếng Việt, 4 bước của mô hình tiếp cận CDIO được hiểu là gì?
+A. Nghiên cứu - Biên soạn - Thẩm định - Ban hành
+B*. Khảo sát/Hình thành ý tưởng - Thiết kế - Triển khai - Vận hành
+C. Phân tích - Tổng hợp - Đánh giá - Cải tiến
+D. Giảng dạy - Thảo luận - Thực hành - Thi cử
+
+Câu 10. Ở nhiều cơ sở giáo dục đại học Việt Nam hiện nay, cách tiếp cận nào trong thiết kế xây dựng chương trình vẫn đang giữ vai trò chủ đạo?
+A. Cách tiếp cận CDIO
+B*. Cách tiếp cận nội dung
+C. Cách tiếp cận phát triển
+D. Cách tiếp cận hiện sinh
+
+Câu 11. Có bao nhiêu nguyên tắc phát triển chương trình giáo dục được phân tích trong Chương 3?
+A. 5 nguyên tắc
+B. 6 nguyên tắc
+C*. 7 nguyên tắc
+D. 8 nguyên tắc
+
+Câu 12. Theo Điều 39 của Luật Giáo dục 2005 được trích dẫn trong bài giảng, mục tiêu của giáo dục trình độ cao đẳng là gì?
+A. Tập trung đào tạo những nhà nghiên cứu có kiến thức lý thuyết chuyên sâu, phục vụ chủ yếu cho hoạt động nghiên cứu hàn lâm.
+B*. Giúp sinh viên có kiến thức chuyên môn và kỹ năng thực hành cơ bản để giải quyết những vấn đề thông thường thuộc chuyên ngành
+C. Đào tạo đội ngũ chuyên gia có năng lực nghiên cứu chuyên sâu và thiết kế, vận hành những hệ thống kỹ thuật phức tạp.
+D. Chú trọng phát triển thể chất, rèn luyện ngoại ngữ và các kỹ năng bổ trợ mà không đặt trọng tâm vào kiến thức chuyên môn.
+
+Câu 13. Theo Điều 39 Luật Giáo dục 2005, giáo dục trình độ đại học khác cao đẳng ở điểm cốt lõi nào về năng lực?
+A. Chủ yếu yêu cầu người học ghi nhớ nội dung giáo trình và vận dụng những kiến thức đã học trong các tình huống quen thuộc.
+B*. Có khả năng nghiên cứu độc lập, sáng tạo, giải quyết những vấn đề phức tạp thuộc chuyên ngành
+C. Không đặt ra yêu cầu thực hành nghề nghiệp hoặc vận dụng kiến thức chuyên môn trong môi trường làm việc thực tế.
+D. Có thời gian đào tạo ngắn hơn trình độ cao đẳng và tập trung chủ yếu vào việc trang bị kiến thức nền tảng.
+
+Câu 14. Nguyên tắc "Đảm bảo phân định theo năng lực" yêu cầu chương trình phải phân định rõ 3 nhóm năng lực nào?
+A. Năng lực nghe, năng lực nói, năng lực viết
+B*. Năng lực nhận thức, năng lực tư duy và năng lực vận hành
+C. Năng lực quản lý, năng lực tài chính, năng lực giao tiếp
+D. Năng lực tự học, năng lực làm việc nhóm, năng lực lãnh đạo
+
+Câu 15. Nguyên tắc "Đảm bảo hiệu quả và hiệu suất đào tạo" đề cập đến mối quan hệ nào?
+A. Xem xét sự tương quan giữa quy mô tuyển sinh, số lượng sinh viên và khả năng đáp ứng về cơ sở vật chất, phòng học.
+B*. Giữa kết quả mục tiêu đạt được với chi phí, thời gian và nguồn lực đầu tư
+C. Đánh giá mối liên hệ giữa kết quả học tập lý thuyết với kết quả rèn luyện kỹ năng thực hành của người học.
+D. Xem xét sự cân đối giữa nguồn thu học phí của cơ sở đào tạo với kinh phí chi trả lương và phụ cấp cho giảng viên.
+
+Câu 16. Nguyên tắc "Tính sư phạm của chương trình đào tạo" đòi hỏi chương trình phải tuân thủ điều gì?
+A. Được xây dựng dựa trên định hướng quản lý và sở thích cá nhân của hiệu trưởng, phù hợp với điều kiện riêng của nhà trường.
+B*. Phù hợp với đặc điểm tâm sinh lý lứa tuổi, quy luật nhận thức và logic sư phạm từ đơn giản đến phức tạp
+C. Sắp xếp phần lớn kiến thức chuyên sâu vào năm học đầu tiên để người học sớm tiếp cận với nội dung chuyên ngành nâng cao.
+D. Giảm thiểu tối đa các môn học đại cương nhằm dành phần lớn thời lượng chương trình cho những học phần chuyên môn.
+
+Câu 17. Khối kiến thức trong chương trình đào tạo đại học thường được phân định thành hai khối chính nào?
+A. Khối kiến thức bắt buộc và khối kiến thức tự do
+B*. Khối kiến thức giáo dục đại cương và khối kiến thức giáo dục chuyên nghiệp
+C. Khối kiến thức lý thuyết và khối kiến thức bài tập
+D. Khối kiến thức cơ bản và khối kiến thức nâng cao
+
+Câu 18. Mô hình xây dựng chương trình học của Ralph W. Tyler gồm bao nhiêu bước tổng quát?
+A. 4 bước
+B. 5 bước
+C*. 6 bước
+D. 7 bước
+
+Câu 19. Để xác định các mục tiêu chung trong mô hình Tyler, người làm chương trình phải phân tích nhu cầu từ 3 nguồn dữ liệu nào?
+A. Nhà trường, Bộ Giáo dục, Doanh nghiệp
+B*. Sinh viên, Xã hội hiện tại, và Chuyên gia môn học
+C. Giảng viên, Phụ huynh, Cựu sinh viên
+D. Lý thuyết, Thực hành, Kiểm tra
+
+Câu 20. Trong mô hình Ralph Tyler, hai "bức màn lọc" (screens) được sử dụng để sàng lọc mục tiêu là gì?
+A. Bức màn kinh tế và Bức màn xã hội
+B*. Bức màn triết lý giáo dục và Bức màn tâm lý học tập
+C. Bức màn công nghệ và Bức màn nhân sự
+D. Bức màn pháp lý và Bức màn thể chất
+
+Câu 21. Mô hình của Ralph Tyler được phát triển theo phương pháp tư duy nào?
+A. Phép quy nạp đi từ các trường hợp riêng lẻ lên khái quát
+B*. Phép suy diễn (từ cái tổng quát đến cái cụ thể)
+C. Phép ngẫu nhiên không có định hướng logic xác định
+D. Phép diễn dịch đảo ngược cấu trúc lập luận ban đầu
+
+Câu 22. Trái ngược với mô hình Tyler, mô hình xây dựng chương trình của Hilda Taba được thực hiện theo phương pháp nào?
+A. Phép suy diễn xuất phát từ các nguyên lý tổng quát
+B*. Phép quy nạp (bắt đầu từ việc triển khai thử nghiệm các đơn vị dạy học cụ thể)
+C. Phép triết học duy tâm đặt nhận thức lên trên thực tiễn
+D. Phép phân tích hệ thống cố định và ít biến đổi
+
+Câu 23. Theo Hilda Taba, ai nên là người trực tiếp thiết kế các đơn vị dạy học thử nghiệm?
+A. Các chuyên gia hành chính của Bộ
+B*. Người dạy (giảng viên)
+C. Sinh viên năm cuối
+D. Các nhà tài trợ dự án
+
+Câu 24. Quy trình xây dựng đơn vị thử nghiệm do Taba đề xuất gồm bao nhiêu bước cụ thể?
+A. 5 bước
+B. 6 bước
+C*. 8 bước
+D. 10 bước
+
+Câu 25. Mô hình xây dựng chương trình của Saylor, Alexander và Lewis khái quát hóa quá trình phát triển chương trình gồm mấy bước?
+A. 3 bước
+B*. 4 bước (Xác định mục tiêu -> Thiết kế -> Thực hiện -> Đánh giá)
+C. 5 bước
+D. 6 bước
+
+Câu 26. Theo Saylor và các cộng sự, mục tiêu chương trình được xác định theo 4 lĩnh vực chính gồm: năng lực phát triển cá nhân, năng lực xã hội, sự chuyên môn hóa và yếu tố nào?
+A. Năng lực thể thao
+B*. Năng lực học tập suốt đời
+C. Năng lực quản lý tài chính
+D. Năng lực lập trình
+
+Câu 27. Mô hình phát triển chương trình của Peter F. Oliva bao gồm bao nhiêu thành phần và bước thực hiện?
+A. 8 thành phần, 10 bước
+B. 10 thành phần, 15 bước
+C*. 12 thành phần, 17 bước
+D. 15 thành phần, 20 bước
+
+Câu 28. Tiêu chí nào sau đây KHÔNG thuộc các tiêu chí xây dựng mô hình của Peter F. Oliva?
+A. Đơn giản, dễ hiểu
+B. Toàn diện, đủ các thành phần
+C*. Phức tạp và bảo mật cao
+D. Mối quan hệ giữa các thành phần rõ ràng, logic
+
+Câu 29. Bước 1 trong quy trình 17 bước của mô hình Peter F. Oliva là gì?
+A. Xác định mục tiêu giảng dạy
+B*. Xác định nhu cầu chung của người học
+C. Lựa chọn phương pháp dạy học
+D. Đánh giá chương trình
+
+Câu 30. Khái niệm "Phát triển chương trình giáo dục" có ưu điểm nổi bật là coi việc xây dựng chương trình là gì?
+A. Một trạng thái tĩnh tại, khép kín và bất biến theo thời gian
+B*. Một quá trình liên tục, có sự phản hồi để kịp thời điều chỉnh các khâu
+C. Công việc biên soạn và cập nhật sách giáo khoa đơn thuần
+D. Nhiệm vụ thực hiện một lần duy nhất khi mới thành lập trường
+
+Câu 31. Mô hình xây dựng chương trình môn học tích hợp theo tiếp cận CDIO do tác giả đề xuất gồm mấy thành phần cốt lõi?
+A. 3 thành phần
+B. 4 thành phần
+C*. 5 thành phần
+D. 6 thành phần
+
+Câu 32. Thành phần đầu tiên trong mô hình xây dựng chương trình môn học tích hợp theo tiếp cận CDIO là gì?
+A. Tuyên bố mục đích
+B*. Phân tích nhu cầu về môn học
+C. Lựa chọn nội dung
+D. Đánh giá môn học
+
+Câu 33. Khi phân tích nhu cầu về môn học, đối tượng cựu sinh viên được điều tra khảo sát nên ưu tiên những người đã tốt nghiệp khoảng bao nhiêu năm?
+A. 1 năm và 2 năm
+B*. 5 năm và 15 năm
+C. Trên 30 năm
+D. Vừa mới tốt nghiệp 1 tháng
+
+Câu 34. Việc lấy ý kiến cựu sinh viên đã tốt nghiệp 5-15 năm nhằm mục đích gì?
+A. Huy động nguồn lực tài chính từ những người đã tốt nghiệp nhằm hỗ trợ nhà trường nâng cấp cơ sở vật chất và cải thiện điều kiện đào tạo.
+B*. Họ đã đủ chín chắn để nhớ lại quá trình đào tạo và đủ thâm niên để phản ánh tính hữu ích của môn học trong thực tế công việc
+C. Tạo cơ hội để cựu sinh viên tham gia trực tiếp vào hoạt động giảng dạy, hỗ trợ giảng viên phụ trách các học phần chuyên môn.
+D. Thu thập ý kiến nhằm điều chỉnh kế hoạch đào tạo, giảm bớt thời lượng học tập và rút ngắn thời gian hoàn thành chương trình cho khóa sau.
+
+Câu 35. Trong bảng quy trình 8 bước triển khai quản lý xây dựng chương trình môn học, ai là người ra quyết định thành lập nhóm biên soạn và Hội đồng thẩm định?
+A. Trưởng bộ môn
+B*. Hiệu trưởng
+C. Trưởng phòng Đào tạo
+D. Chủ tịch Hội sinh viên
+
+Câu 36. Bước 5 trong quy trình 8 bước tổ chức xây dựng chương trình môn học là công việc gì?
+A. Thành lập nhóm biên soạn chương trình môn học chuyên trách
+B*. Tổ chức hội thảo lần 2 lấy ý kiến rộng rãi về bản dự thảo CTMH
+C. Ban hành và phê duyệt chương trình môn học chính thức
+D. Thực thi và triển khai chương trình môn học vào giảng dạy
+
+Câu 37. Quyết định phê duyệt và ban hành chương trình môn học thuộc thẩm quyền của chủ thể nào?
+A. Chủ nhiệm khoa
+B. Trưởng nhóm biên soạn
+C*. Hiệu trưởng
+D. Giảng viên phụ trách môn học
+
+Câu 38. Đề cương môn học được xem là văn bản pháp quy ở cấp nào đối với môn học?
+A. Cấp Bộ Giáo dục
+B*. Cấp cơ sở đào tạo/Trường
+C. Cấp lớp học
+D. Cấp cá nhân giảng viên
+
+Câu 39. Trong mục thông tin về môn học của đề cương chi tiết, yếu tố "môn học tiên quyết" được hiểu là gì?
+A. Môn học nhẹ nhàng và dễ đạt điểm cao nhất trong học kỳ
+B*. Môn học cung cấp kiến thức nền cho môn này và phải được học trước
+C. Môn học được bố trí học song song trong cùng một học kỳ
+D. Môn học bổ trợ không tính vào tổng số tín chỉ tích lũy
+
+Câu 40. Theo quy định phổ biến trong đề cương môn học được trích dẫn trong bài giảng, sinh viên vắng mặt bao nhiêu % số giờ lên lớp sẽ KHÔNG được dự thi cuối kỳ?
+A. 10% số giờ
+B. 15% số giờ
+C*. 20% số giờ
+D. 50% số giờ
+
+Câu 41. Trong quy định đánh giá môn học, nếu sinh viên thiếu một điểm thành phần (bài kiểm tra/bài tập) thì kết quả sẽ xử lý ra sao?
+A. Được lấy điểm thi cuối kỳ bù vào
+B*. Không đạt điểm môn học (không có điểm toàn môn)
+C. Tự động tính điểm 5
+D. Do giảng viên tùy ý quyết định
+
+Câu 42. Đối với bài tập, tiểu luận nộp muộn sau thời hạn quy định mà không có giấy xin phép gia hạn được giảng viên đồng ý thì xử lý thế nào?
+A. Vẫn chấm điểm bình thường
+B*. Không được chấp nhận (không chấm điểm)
+C. Cộng thêm điểm ưu tiên
+D. Chuyển sang học kỳ sau chấm
+
+Câu 43. Vấn đề "Đạo văn" (Plagiarism) trong thực thi chương trình môn học cần được quy định như thế nào?
+A. Có thể linh hoạt bỏ qua các trường hợp đạo văn ở sinh viên năm thứ nhất vì đây là giai đoạn người học mới làm quen với phương pháp học tập ở bậc đại học.
+B*. Quy định cụ thể các mức xử phạt từ trừ điểm, hủy bài đến không công nhận điểm môn học
+C. Không cần đề cập đến vấn đề đạo văn trong đề cương môn học vì nội dung này đã được quy định chung trong quy chế đào tạo của nhà trường.
+D. Chỉ cần nhắc nhở trực tiếp bằng lời khi phát hiện vi phạm, không cần áp dụng hình thức xử lý hoặc ghi nhận mức độ vi phạm cụ thể.
+
+Câu 44. Mục tiêu chung về kiến thức, kỹ năng, thái độ trong đề cương môn học thể hiện trực tiếp yếu tố nào?
+A. Thể hiện quy mô tài liệu học tập thông qua số trang của giáo trình chính và các tài liệu tham khảo được sử dụng trong môn học.
+B*. Chuẩn đầu ra của môn học (đối ứng với chuẩn đầu ra của ngành đào tạo)
+C. Thể hiện cách thức tổ chức giảng dạy thông qua tổng số buổi học lý thuyết được bố trí trong kế hoạch giảng dạy của môn học.
+D. Phản ánh chế độ đãi ngộ dành cho giảng viên thông qua mức lương và các khoản phụ cấp tương ứng với nhiệm vụ giảng dạy.
+
+Câu 45. Việc phân bố số giờ tín chỉ trong đề cương môn học phải làm rõ các hình thức dạy học nào?
+A. Giảng lý thuyết, nghe nhạc, giải trí
+B*. Lý thuyết, thảo luận, thực hành và tự học
+C. Học trên lớp và học ở nhà
+D. Thi giữa kỳ và thi cuối kỳ
+
+Câu 46. Sự khác biệt cơ bản giữa "Xây dựng chương trình" truyền thống và "Phát triển chương trình" hiện đại là gì?
+A. Xây dựng chương trình thường đòi hỏi nguồn kinh phí lớn hơn do phải đầu tư nhiều hơn cho việc biên soạn và hoàn thiện nội dung đào tạo.
+B*. Phát triển chương trình coi đây là quá trình liên tục, mềm dẻo, luôn có sự phản hồi và cải tiến
+C. Xây dựng chương trình không yêu cầu biên soạn đề cương chi tiết vì nội dung giảng dạy có thể được triển khai linh hoạt theo từng buổi học.
+D. Phát triển chương trình không cần thực hiện hoạt động đánh giá vì nội dung đào tạo được điều chỉnh dựa trên kinh nghiệm của người giảng dạy.
+
+Câu 47. Trong quy trình 8 bước của Taba, bước "Chẩn đoán nhu cầu" nằm ở vị trí nào?
+A. Bước cuối cùng (Bước 8)
+B*. Bước đầu tiên (Bước 1)
+C. Bước giữa (Bước 4)
+D. Không nằm trong quy trình
+
+Câu 48. Theo bài giảng, khi viết mục tiêu môn học, người biên soạn cần tránh nhược điểm phổ biến nào?
+A. Diễn đạt mục tiêu quá chi tiết và cụ thể
+B*. Viết chung chung, không tường minh, không đo lường được
+C. Sử dụng các động từ hành động cụ thể, rõ ràng
+D. Phân định rạch ròi giữa kiến thức và kỹ năng
+
+Câu 49. Việc tổ chức lấy ý kiến của nhà sử dụng lao động khi xây dựng chương trình môn học thể hiện việc tuân thủ tiếp cận nào?
+A. Tiếp cận theo định hướng triết học hàn lâm thuần túy
+B*. Tiếp cận đáp ứng nhu cầu xã hội và thị trường lao động
+C. Tiếp cận nội dung truyền thống nặng về ghi nhớ
+D. Tiếp cận dựa trên sở thích cá nhân của người soạn
+
+Câu 50. Ý nghĩa quan trọng nhất của việc xây dựng đề cương môn học chuẩn hóa theo quy trình khoa học là gì?
+A. Đáp ứng yêu cầu về hồ sơ và thủ tục hành chính, tạo cơ sở để nhà trường hoàn thiện tài liệu phục vụ các đợt kiểm tra, thanh tra giáo dục.
+B*. Đảm bảo chất lượng đào tạo, minh bạch thông tin cho người học và giúp quản lý thực thi chương trình hiệu quả
+C. Mở rộng quy mô đào tạo bằng cách bổ sung thêm nhiều môn học mới, đa dạng hóa nội dung và tăng số lượng học phần trong chương trình.
+D. Giảm bớt trách nhiệm của giảng viên trong quá trình giảng dạy, chuyển một phần công việc tổ chức và quản lý lớp học sang bộ phận đào tạo.
