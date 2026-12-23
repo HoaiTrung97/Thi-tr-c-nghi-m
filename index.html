@@ -24,15 +24,26 @@
   .file-item button { flex-shrink: 0; }
   .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
   .checks { display: flex; flex-wrap: wrap; gap: 18px; margin: 15px 0; }
-  .checks label { display: flex; align-items: center; gap: 7px; font-size: 14px; }
+  .checks label { display: flex; align-items: center; gap: 7px; font-size: 14px; cursor: pointer; }
   .quiz-top { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: center; margin-bottom: 14px; }
   .question { padding: 17px; margin: 12px 0; }
   .question-title { font-weight: 700; margin-bottom: 12px; white-space: pre-wrap; }
+  .q-media { margin: 10px 0 14px; }
+  .q-media img { max-width: 100%; max-height: 360px; border-radius: 10px; border: 1px solid #e5eaf1; display: block; object-fit: contain; background: #f8fafc; }
+  .img-missing { padding: 10px 12px; border-radius: 8px; background: #fef3c7; color: #92400e; font-size: 13px; border: 1px solid #fde68a; }
   .option { display: flex; align-items: flex-start; gap: 9px; padding: 10px 11px; margin: 7px 0; border: 1px solid #e5eaf1; border-radius: 9px; cursor: pointer; }
   .option input { margin-top: 4px; }
   .option.correct { background: #dcfce7; border-color: #22c55e; color: #166534; }
   .option.wrong { background: #fee2e2; border-color: #ef4444; color: #991b1b; }
   .option.disabled { cursor: default; }
+  .essay-wrap { margin: 10px 0; }
+  .essay-input { width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 9px; font: inherit; font-size: 15px; transition: border-color .15s, background .15s; }
+  .essay-input:focus { outline: none; border-color: #2563eb; box-shadow: 0 0 0 3px rgba(37,99,235,.12); }
+  .essay-input.correct { background: #dcfce7; border-color: #22c55e; color: #166534; font-weight: 600; }
+  .essay-input.wrong { background: #fee2e2; border-color: #ef4444; color: #991b1b; font-weight: 600; }
+  .instant-note { margin-top: 10px; padding: 9px 12px; border-radius: 8px; font-size: 13.5px; font-weight: 600; }
+  .instant-note.ok { background: #dcfce7; color: #166534; }
+  .instant-note.bad { background: #fee2e2; color: #991b1b; }
   .result { padding: 15px; border-radius: 10px; background: #eff6ff; margin: 14px 0; font-weight: 700; }
   .error { color: #b91c1c; background: #fef2f2; border: 1px solid #fecaca; padding: 12px; border-radius: 9px; }
   .small { font-size: 12px; }
@@ -64,8 +75,10 @@
       <div class="checks">
         <label><input type="checkbox" id="shuffleQuestions"> Trộn thứ tự câu hỏi</label>
         <label><input type="checkbox" id="shuffleOptions"> Trộn thứ tự đáp án</label>
+        <label><input type="checkbox" id="instantFeedback"> Hiện kết quả ngay khi trả lời</label>
+        <label><input type="checkbox" id="hideOptionLabels"> Ẩn ký tự A, B, C, D</label>
       </div>
-      <div class="muted small">Chọn tùy chọn trộn trước khi bắt đầu làm bài.</div>
+      <div class="muted small">Trộn câu hỏi và đáp án áp dụng khi bấm Bắt đầu; hiện kết quả ngay và ẩn ký tự A, B, C, D có thể bật/tắt cả trước lẫn trong lúc làm bài.</div>
       <div class="toolbar" style="margin-top:14px">
         <button id="startBtn" class="primary">Bắt đầu làm bài</button>
       </div>
@@ -80,7 +93,6 @@
 
 <script>
 (() => {
-  // File danh sách đề nằm cạnh index.html.
   const MANIFEST_URL = './questions.json';
 
   const fileList = document.getElementById('fileList');
@@ -90,10 +102,76 @@
   const questionArea = document.getElementById('questionArea');
   const resultArea = document.getElementById('resultArea');
   const submitArea = document.getElementById('submitArea');
+  const instantFeedbackEl = document.getElementById('instantFeedback');
+  const hideOptionLabelsEl = document.getElementById('hideOptionLabels');
 
   let examList = [];
+  let currentExamFile = '';
   let currentQuestions = [];
   let submitted = false;
+  let quizStarted = false;
+
+  function normalizeRelPath(p) {
+    return (p || '')
+      .trim()
+      .replace(/\\/g, '/')
+      .replace(/^\.?\//, '');
+  }
+
+  function normalizeVietnameseAnswer(str) {
+    return (str || '')
+      .toLowerCase()
+      .replace(/đ/g, 'd')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  function getOptionLabel(index) {
+    return String.fromCharCode(65 + index);
+  }
+
+  function formatOptionText(index, optText) {
+    return hideOptionLabelsEl.checked ? optText : `${getOptionLabel(index)}. ${optText}`;
+  }
+
+  function getImageCandidates(imgPath, examFile) {
+    const cleanImg = normalizeRelPath(imgPath);
+    if (!cleanImg) return [];
+    if (/^(https?:\/\/|data:|blob:|\/)/i.test(imgPath.trim())) {
+      return [imgPath.trim()];
+    }
+
+    const candidates = [];
+    const cleanExam = normalizeRelPath(examFile);
+    const lastSlash = cleanExam.lastIndexOf('/');
+    const examDir = lastSlash >= 0 ? cleanExam.slice(0, lastSlash + 1) : '';
+
+    if (examDir) candidates.push(`./${examDir}${cleanImg}`);
+    candidates.push(`./${cleanImg}`);
+    return [...new Set(candidates)];
+  }
+
+  function extractInlineTags(line, q) {
+    let working = line;
+
+    working = working.replace(/<img\s+(?:src\s*=\s*)?["']([^"']+)["']\s*\/?>/gi, (_, src) => {
+      q.images.push(src.trim());
+      return ' ';
+    });
+
+    working = working.replace(/<text\s*=\s*["']([^"']*)["']\s*\/?>/gi, (_, ans) => {
+      q.type = 'essay';
+      q.acceptedAnswers = ans
+        .split('|')
+        .map(s => s.trim())
+        .filter(Boolean);
+      return ' ';
+    });
+
+    return working.replace(/[ \t]{2,}/g, ' ').trim();
+  }
 
   function parseQuestions(text) {
     const lines = text.replace(/^\uFEFF/, '').split(/\r?\n/);
@@ -110,25 +188,42 @@
 
       if (qMatch) {
         if (current) questions.push(current);
-        current = { text: qMatch[1].trim(), options: [] };
+        current = {
+          type: 'mcq',
+          text: '',
+          images: [],
+          options: [],
+          acceptedAnswers: [],
+          selected: null,
+          essayAnswer: ''
+        };
+        current.text = extractInlineTags(qMatch[1], current);
       } else if (optMatch && current) {
+        const cleanedOpt = extractInlineTags(optMatch[3], current);
         current.options.push({
-          label: optMatch[1].toUpperCase(),
-          text: optMatch[3].trim(),
+          text: cleanedOpt,
           correct: Boolean(optMatch[2])
         });
-      } else if (current && current.options.length === 0) {
-        current.text += (current.text ? '\n' : '') + line;
-      } else if (current && current.options.length > 0) {
-        current.options[current.options.length - 1].text += ' ' + line;
+      } else if (current) {
+        const cleanedLine = extractInlineTags(line, current);
+        if (!cleanedLine) continue;
+        if (current.type === 'mcq' && current.options.length === 0) {
+          current.text += (current.text ? '\n' : '') + cleanedLine;
+        } else if (current.type === 'mcq' && current.options.length > 0) {
+          current.options[current.options.length - 1].text += ' ' + cleanedLine;
+        } else if (current.type === 'essay') {
+          current.text += (current.text ? '\n' : '') + cleanedLine;
+        }
       }
     }
     if (current) questions.push(current);
 
-    // Chỉ nhận câu có nội dung, ít nhất 2 lựa chọn và đúng duy nhất 1 đáp án.
-    return questions.filter(q =>
-      q.text && q.options.length >= 2 && q.options.filter(o => o.correct).length === 1
-    );
+    return questions.filter(q => {
+      const hasPrompt = Boolean(q.text) || q.images.length > 0;
+      if (!hasPrompt) return false;
+      if (q.type === 'essay') return q.acceptedAnswers.length > 0;
+      return q.options.length >= 2 && q.options.filter(o => o.correct).length === 1;
+    });
   }
 
   function shuffle(array) {
@@ -138,6 +233,21 @@
       [result[i], result[j]] = [result[j], result[i]];
     }
     return result;
+  }
+
+  function isQuestionAnswered(q) {
+    if (q.type === 'essay') return q.essayAnswer.trim().length > 0;
+    return q.selected !== null;
+  }
+
+  function isQuestionCorrect(q) {
+    if (q.type === 'essay') {
+      const userNorm = normalizeVietnameseAnswer(q.essayAnswer);
+      if (!userNorm) return false;
+      return q.acceptedAnswers.some(ans => normalizeVietnameseAnswer(ans) === userNorm);
+    }
+    const correctIndex = q.options.findIndex(o => o.correct);
+    return correctIndex >= 0 && q.selected === correctIndex;
   }
 
   function showError(message) {
@@ -190,19 +300,24 @@
   async function openQuiz(index) {
     const exam = examList[index];
     try {
-      const response = await fetch(exam.file);
+      const response = await fetch(exam.file, { cache: 'no-store' });
       if (!response.ok) throw new Error(`Không tải được file ${exam.file} (HTTP ${response.status}).`);
       const text = await response.text();
       const parsed = parseQuestions(text);
       if (!parsed.length) {
-        throw new Error('Không tìm thấy câu hỏi hợp lệ. Mỗi câu cần có ít nhất 2 đáp án và đúng duy nhất 1 đáp án được đánh dấu *. ');
+        throw new Error('Không tìm thấy câu hỏi hợp lệ. Câu trắc nghiệm cần ít nhất 2 đáp án và đúng 1 đáp án *; câu tự luận cần <text="..."/>.');
       }
 
+      currentExamFile = exam.file;
       currentQuestions = parsed.map(q => ({
         ...q,
+        images: [...q.images],
         options: q.options.map(o => ({ ...o })),
-        selected: null
+        acceptedAnswers: [...q.acceptedAnswers],
+        selected: null,
+        essayAnswer: ''
       }));
+
       document.getElementById('quizName').textContent = exam.name;
       document.getElementById('quizMeta').textContent = `${parsed.length} câu hỏi`;
       library.classList.add('hidden');
@@ -216,6 +331,7 @@
       resultArea.innerHTML = '';
       submitArea.classList.add('hidden');
       submitted = false;
+      quizStarted = false;
     } catch (error) {
       alert(error.message);
     }
@@ -226,9 +342,16 @@
       currentQuestions = shuffle(currentQuestions);
     }
     if (document.getElementById('shuffleOptions').checked) {
-      currentQuestions.forEach(q => q.options = shuffle(q.options));
+      currentQuestions.forEach(q => {
+        if (q.type === 'mcq') q.options = shuffle(q.options);
+      });
     }
-    currentQuestions.forEach(q => q.selected = null);
+    currentQuestions.forEach(q => {
+      q.selected = null;
+      q.essayAnswer = '';
+    });
+    quizStarted = true;
+    submitted = false;
     document.getElementById('startBtn').classList.add('hidden');
     document.getElementById('shuffleQuestions').disabled = true;
     document.getElementById('shuffleOptions').disabled = true;
@@ -236,64 +359,186 @@
     renderQuestions();
   });
 
+  function applyQuestionFeedback(card, q, revealEvenIfUnanswered = false) {
+    const showInstant = instantFeedbackEl.checked && !submitted;
+    const answered = isQuestionAnswered(q);
+    const shouldShow = submitted || (showInstant && answered) || revealEvenIfUnanswered;
+
+    const oldNote = card.querySelector('.instant-note');
+    if (oldNote) oldNote.remove();
+
+    if (q.type === 'essay') {
+      const input = card.querySelector('.essay-input');
+      input.classList.remove('correct', 'wrong');
+      input.disabled = submitted || (showInstant && answered);
+
+      if (shouldShow && answered) {
+        const right = isQuestionCorrect(q);
+        input.classList.add(right ? 'correct' : 'wrong');
+        const note = document.createElement('div');
+        note.className = `instant-note ${right ? 'ok' : 'bad'}`;
+        note.textContent = right
+          ? 'Chính xác!'
+          : `Chưa chính xác — Đáp án đúng: ${q.acceptedAnswers.join(' / ')}`;
+        card.appendChild(note);
+      }
+      return;
+    }
+
+    const labels = [...card.querySelectorAll('.option')];
+    labels.forEach((label, oi) => {
+      label.classList.remove('correct', 'wrong', 'disabled');
+      const input = label.querySelector('input');
+      input.disabled = submitted || (showInstant && answered);
+
+      const textSpan = label.querySelector('.option-text');
+      if (textSpan) textSpan.textContent = formatOptionText(oi, q.options[oi].text);
+
+      if (shouldShow) {
+        label.classList.add('disabled');
+        const opt = q.options[oi];
+        if (opt.correct) label.classList.add('correct');
+        if (q.selected === oi && !opt.correct) label.classList.add('wrong');
+      }
+    });
+
+    if (shouldShow && answered) {
+      const correctIdx = q.options.findIndex(o => o.correct);
+      const correctOpt = correctIdx >= 0 ? q.options[correctIdx] : null;
+      const isRight = isQuestionCorrect(q);
+      const note = document.createElement('div');
+      note.className = `instant-note ${isRight ? 'ok' : 'bad'}`;
+      note.textContent = isRight
+        ? 'Chính xác!'
+        : `Chưa chính xác${correctOpt ? ` — Đáp án đúng: ${formatOptionText(correctIdx, correctOpt.text)}` : ''}`;
+      card.appendChild(note);
+    }
+  }
+
+  function refreshAllCards() {
+    if (!quizStarted) return;
+    [...questionArea.querySelectorAll('.question')].forEach((card, qi) => {
+      applyQuestionFeedback(card, currentQuestions[qi], submitted);
+    });
+  }
+
+  instantFeedbackEl.addEventListener('change', refreshAllCards);
+  hideOptionLabelsEl.addEventListener('change', refreshAllCards);
+
+  function attachImageWithFallback(container, imgPath) {
+    const candidates = getImageCandidates(imgPath, currentExamFile);
+    if (!candidates.length) return;
+
+    const img = document.createElement('img');
+    img.alt = imgPath;
+    let attempt = 0;
+
+    function tryNext() {
+      if (attempt >= candidates.length) {
+        img.remove();
+        const missing = document.createElement('div');
+        missing.className = 'img-missing';
+        missing.textContent = `Không tải được ảnh "${imgPath}".`;
+        container.appendChild(missing);
+        return;
+      }
+      img.src = candidates[attempt++];
+    }
+
+    img.addEventListener('error', tryNext);
+    container.appendChild(img);
+    tryNext();
+  }
+
   function renderQuestions() {
     questionArea.innerHTML = '';
     currentQuestions.forEach((q, qi) => {
       const card = document.createElement('article');
       card.className = 'question';
+
       const title = document.createElement('div');
       title.className = 'question-title';
       title.textContent = `Câu ${qi + 1}. ${q.text}`;
       card.appendChild(title);
 
-      q.options.forEach((opt, oi) => {
-        const label = document.createElement('label');
-        label.className = 'option';
-        const radio = document.createElement('input');
-        radio.type = 'radio';
-        radio.name = `question-${qi}`;
-        radio.value = String(oi);
-        radio.checked = q.selected === oi;
-        radio.disabled = submitted;
-        radio.addEventListener('change', () => { q.selected = oi; });
-        const text = document.createElement('span');
-        text.textContent = `${opt.label}. ${opt.text}`;
-        label.append(radio, text);
-        card.appendChild(label);
-      });
+      if (q.images.length) {
+        const mediaWrap = document.createElement('div');
+        mediaWrap.className = 'q-media';
+        q.images.forEach(imgPath => attachImageWithFallback(mediaWrap, imgPath));
+        card.appendChild(mediaWrap);
+      }
+
+      if (q.type === 'essay') {
+        const wrap = document.createElement('div');
+        wrap.className = 'essay-wrap';
+        const input = document.createElement('input');
+        input.type = 'text';
+        input.className = 'essay-input';
+        input.placeholder = 'Nhập câu trả lời của bạn...';
+        input.value = q.essayAnswer;
+
+        input.addEventListener('input', () => {
+          q.essayAnswer = input.value;
+          if (!instantFeedbackEl.checked) applyQuestionFeedback(card, q);
+        });
+        input.addEventListener('change', () => {
+          q.essayAnswer = input.value;
+          applyQuestionFeedback(card, q);
+        });
+        input.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' && instantFeedbackEl.checked) {
+            e.preventDefault();
+            q.essayAnswer = input.value;
+            applyQuestionFeedback(card, q);
+          }
+        });
+
+        wrap.appendChild(input);
+        card.appendChild(wrap);
+      } else {
+        q.options.forEach((opt, oi) => {
+          const label = document.createElement('label');
+          label.className = 'option';
+          const radio = document.createElement('input');
+          radio.type = 'radio';
+          radio.name = `question-${qi}`;
+          radio.value = String(oi);
+          radio.checked = q.selected === oi;
+          radio.addEventListener('change', () => {
+            q.selected = oi;
+            applyQuestionFeedback(card, q);
+          });
+          const text = document.createElement('span');
+          text.className = 'option-text';
+          text.textContent = formatOptionText(oi, opt.text);
+          label.append(radio, text);
+          card.appendChild(label);
+        });
+      }
+
+      applyQuestionFeedback(card, q);
       questionArea.appendChild(card);
     });
   }
 
   document.getElementById('submitBtn').addEventListener('click', () => {
     if (submitted) return;
-    const unanswered = currentQuestions.filter(q => q.selected === null).length;
-    if (unanswered && !confirm(`Bạn còn ${unanswered} câu chưa chọn đáp án. Vẫn nộp bài?`)) return;
+    const unanswered = currentQuestions.filter(q => !isQuestionAnswered(q)).length;
+    if (unanswered && !confirm(`Bạn còn ${unanswered} câu chưa trả lời. Vẫn nộp bài?`)) return;
 
     submitted = true;
     let correctCount = 0;
 
     [...questionArea.querySelectorAll('.question')].forEach((card, qi) => {
       const q = currentQuestions[qi];
-      const correctIndex = q.options.findIndex(o => o.correct);
-      if (q.selected === correctIndex) correctCount++;
-
-      const labels = [...card.querySelectorAll('.option')];
-      labels.forEach((label, oi) => {
-        label.classList.add('disabled');
-        const opt = q.options[oi];
-        if (opt.correct) label.classList.add('correct');
-        if (q.selected === oi && !opt.correct) label.classList.add('wrong');
-        label.querySelector('input').disabled = true;
-      });
+      if (isQuestionCorrect(q)) correctCount++;
+      applyQuestionFeedback(card, q, true);
     });
 
     const total = currentQuestions.length;
-    // const percent = Math.round(correctCount / total * 100);
-	const percent = correctCount * (10 / total);
-    // resultArea.innerHTML = `<div class="result">Kết quả: ${correctCount}/${total} câu đúng (${percent}).</div>
-	resultArea.innerHTML = `<div class="result">Kết quả: ${percent} điểm (${correctCount}/${total}).</div>
-      <div class="muted">Đáp án đúng được tô xanh lá; đáp án bạn chọn nhưng sai được tô đỏ.</div>`;
+    const score = Math.round(correctCount * (10 / total) * 100) / 100;
+    resultArea.innerHTML = `<div class="result">Kết quả: ${score} điểm (${correctCount}/${total}).</div>
+      <div class="muted">Đáp án đúng được tô xanh lá; đáp án bạn chọn/nhập nhưng sai được tô đỏ.</div>`;
     submitArea.classList.add('hidden');
 
     const retry = document.createElement('button');
@@ -301,8 +546,12 @@
     retry.textContent = 'Làm lại đề này';
     retry.style.marginTop = '12px';
     retry.addEventListener('click', () => {
-      currentQuestions.forEach(q => q.selected = null);
+      currentQuestions.forEach(q => {
+        q.selected = null;
+        q.essayAnswer = '';
+      });
       submitted = false;
+      quizStarted = false;
       resultArea.innerHTML = '';
       document.getElementById('shuffleQuestions').disabled = false;
       document.getElementById('shuffleOptions').disabled = false;
@@ -317,6 +566,8 @@
     library.classList.remove('hidden');
     questionArea.innerHTML = '';
     resultArea.innerHTML = '';
+    quizStarted = false;
+    submitted = false;
   });
 
   loadExamList();
