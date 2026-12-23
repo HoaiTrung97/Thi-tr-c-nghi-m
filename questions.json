@@ -1,19 +1,23 @@
 [
   {
+    "name": "XDPTCT_C0",
+    "file": "questions/xdptct_c0.txt"
+  },
+  {
     "name": "XDPTCT_C1",
-    "file": "questions/xdptct_c1.txt"
+    "file": "questions/xdptct_c1_nc.txt"
   },
   {
     "name": "XDPTCT_C2",
-    "file": "questions/xdptct_c2.txt"
+    "file": "questions/xdptct_c2_nc.txt"
   },
   {
     "name": "XDPTCT_C3",
-    "file": "questions/xdptct_c3.txt"
+    "file": "questions/xdptct_c3_nc.txt"
   },
   {
     "name": "XDPTCT_C4",
-    "file": "questions/xdptct_c4.txt"
+    "file": "questions/xdptct_c4_nc.txt"
   },
   {
     "name": "Quản trị mạng Windows",
@@ -22,10 +26,6 @@
   {
     "name": "Quản trị mạng Windows 2",
     "file": "questions/test_2.txt"
-  },
-  {
-    "name": "Đề mẫu 1 - Tin học cơ bản",
-    "file": "questions/bai_1.txt"
   },
   {
     "name": "Đề mẫu 2 - Mạng máy tính",
